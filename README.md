@@ -2,11 +2,13 @@
 
 This project converts the Kannada Ṛgveda Saṃhitā into Roman Baraha for reading and recitation practice. The goal is to cover the full Ṛgveda, with navigation by Maṇḍala and Aṣṭaka.
 
-## Read the preview
+## Read the opening sūktas
 
-[Read Maṇḍala 1, Sūkta 1 in your browser](https://kardin17.github.io/rigveda-baraha/rigveda-1-1-baraha-preview.html)
+[Read the first sūkta of each Maṇḍala](https://kardin17.github.io/rigveda-baraha/opening-suktas.html)
 
-The initial preview contains all nine verses of the Agni Sūkta, with the transliterated heading and its ṛṣi (Viśvāmitra Madhucchandāḥ), devatā (Agni), and chandas (Gāyatrī). The rest of the corpus is planned.
+This release covers **10 sūktas and 169 verses**. The reading page includes the transliterated hymn headings, ṛṣi, devatā, chandas, and Aṣṭaka references. Expand a verse to see its canonical Baraha form alongside the learner-friendly reading form. The verse identifiers and accent sequences were checked against the source. The transliterations are a first pass.
+
+The [original nine-verse Agni Sūkta preview](https://kardin17.github.io/rigveda-baraha/rigveda-1-1-baraha-preview.html) is also available.
 
 ## Transliteration conventions
 
@@ -17,4 +19,4 @@ The initial preview contains all nine verses of the Agni Sūkta, with the transl
 
 ## Source and attribution
 
-The Kannada source is Dayananda Aithal’s [Saswara Rigveda Samhita](https://github.com/daithal/saswara-rigveda). The preview uses his [word-separated Kannada Format 1 for Maṇḍala 1](https://daithal.github.io/saswara-rigveda/Rigveda/SamhitaPatha/Kannada/Mandala/Format1/RVS-Kannada-F1-M01-T1.html). The Sanskrit text, verse identifiers, and digital Kannada svara placements follow that edition.
+The Kannada source is Dayananda Aithal’s [Saswara Rigveda Samhita](https://github.com/daithal/saswara-rigveda). The ten-hymn release uses the [word-separated Kannada Format 1 files](https://github.com/daithal/saswara-rigveda/tree/84d80531829344e029940e297a26b295651f646c/Rigveda/SamhitaPatha/Kannada/Mandala/Format1). The Sanskrit text, verse identifiers, and digital Kannada svara placements follow that edition.
